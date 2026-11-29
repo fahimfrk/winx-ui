@@ -16,16 +16,16 @@ A Windows Phone 8.1 & Windows 10 Mobile Metro-inspired Android home launcher bui
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/1.png" width="220" alt="Start Screen (Transparent Blur)"/><br/><b>Start Screen (Blur)</b></td>
-    <td align="center"><img src="screenshots/8.png" width="220" alt="Start Screen (Vibrant Tiles)"/><br/><b>Start Screen (Accent)</b></td>
-    <td align="center"><img src="screenshots/2.png" width="220" alt="App List Grid"/><br/><b>App List (Grid)</b></td>
-    <td align="center"><img src="screenshots/9.png" width="220" alt="App List Purple Accent"/><br/><b>App List (Themed)</b></td>
-    <td align="center"><img src="screenshots/4.png" width="220" alt="App List Launcher Settings"/><br/><b>App List & Jump</b></td>
-    <td align="center"><img src="screenshots/5.png" width="220" alt="Zune Now Playing"/><br/><b>Zune (Now Playing)</b></td>
-    <td align="center"><img src="screenshots/6.png" width="220" alt="Zune Songs List"/><br/><b>Zune (Songs)</b></td>
-    <td align="center"><img src="screenshots/7.png" width="220" alt="Built-in Files Manager"/><br/><b>Files Manager</b></td>
-    <td align="center"><img src="screenshots/3.png" width="220" alt="Launcher Settings"/><br/><b>Settings</b></td>
-    <td align="center"><img src="screenshots/10.png" width="220" alt="Start & Wallpaper Settings"/><br/><b>Start + Wall</b></td>
+    <td align="center"><img src="screenshots/s1.jpg" width="220" alt="Screenshot 1"/><br/><b>Screen 1</b></td>
+    <td align="center"><img src="screenshots/s2.jpg" width="220" alt="Screenshot 2"/><br/><b>Screen 2</b></td>
+    <td align="center"><img src="screenshots/s3.jpg" width="220" alt="Screenshot 3"/><br/><b>Screen 3</b></td>
+    <td align="center"><img src="screenshots/s4.jpg" width="220" alt="Screenshot 4"/><br/><b>Screen 4</b></td>
+    <td align="center"><img src="screenshots/s5.jpg" width="220" alt="Screenshot 5"/><br/><b>Screen 5</b></td>
+    <td align="center"><img src="screenshots/s6.jpg" width="220" alt="Screenshot 6"/><br/><b>Screen 6</b></td>
+    <td align="center"><img src="screenshots/s7.jpg" width="220" alt="Screenshot 7"/><br/><b>Screen 7</b></td>
+    <td align="center"><img src="screenshots/s8.jpg" width="220" alt="Screenshot 8"/><br/><b>Screen 8</b></td>
+    <td align="center"><img src="screenshots/s9.jpg" width="220" alt="Screenshot 9"/><br/><b>Screen 9</b></td>
+    <td align="center"><img src="screenshots/s10.jpg" width="220" alt="Screenshot 10"/><br/><b>Screen 10</b></td>
   </tr>
 </table>
 
@@ -100,7 +100,7 @@ A Windows Phone 8.1 & Windows 10 Mobile Metro-inspired Android home launcher bui
 1. **Clone the repository**
    ```bash
    git clone https://github.com
-   cd metro-win10-launcher
+   cd winx-ui
    ```
 2. **Install dependencies**
    ```bash
