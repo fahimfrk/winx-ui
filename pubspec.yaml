@@ -1,0 +1,50 @@
+name: metro_win10_launcher
+description: Windows Phone 8.1 Metro Launcher for Android & Flutter — faithful recreation of the WP8.1 Start screen, live tiles, app list, Action Center, keyboard, and built-in Files and Music apps.
+publish_to: 'none'
+version: 1.0.4+5
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10+1
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+  audioplayers: ^6.1.0
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  url_launcher: ^6.3.0
+  crypto: ^3.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: SegoeUI
+      fonts:
+        - asset: assets/fonts/segoeui_light.ttf
+          weight: 200
+        - asset: assets/fonts/segoeui_semilight.ttf
+          weight: 300
+        - asset: assets/fonts/segoeui_regular.ttf
+          weight: 400
+        - asset: assets/fonts/segoeui_semibold.ttf
+          weight: 600
+        - asset: assets/fonts/segoeui_bold.ttf
+          weight: 700
+    - family: Tahoma
+      fonts:
+        - asset: assets/fonts/tahoma.ttf
+
+  assets:
+    - assets/wallpapers/
+    - assets/custom_icons_8/
+    - assets/keyboard/
+    - assets/sounds/
